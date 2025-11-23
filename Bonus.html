@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Bonus</title></head>
+    <body style="background-image: url(imagem/Fundo.jpg);background-repeat: no-repeat;background-attachment: fixed;background-size: 100%;">
+
+    <script>
+document.addEventListener("keypress", function(event) {if (event.key === "Enter") {const btn = document.querySelector("#botao"); btn.click()}})
+        function pergunta1 () {
+            var x
+            x = parseInt(document.getElementById("Var1").value)
+            if (x == 18) {document.getElementById("Var1").style.backgroundColor = "green";document.getElementById("table1").style.backgroundColor = "green";document.getElementById("tr1").style.backgroundColor = "green";document.getElementById("td1").style.backgroundColor = "green";document.getElementById("td2").style.backgroundColor = "green"}
+           else {document.getElementById("Var1").style.backgroundColor = "red";document.getElementById("table1").style.backgroundColor = "red";document.getElementById("tr1").style.backgroundColor = "red";document.getElementById("td1").style.backgroundColor = "red";document.getElementById("td2").style.backgroundColor = "red"}
+        }
+        const btn = document.getElementById("botao1").getElementById("botao3").getElementById("botao4")
+        const btan = document.getElementById("botao2")
+        function pergunta2 () {
+            document.getElementById("botao1").style.backgroundColor = "red"
+            document.getElementById("botao2").style.backgroundColor = "green"
+            document.getElementById("botao3").style.backgroundColor = "red"
+            document.getElementById("botao4").style.backgroundColor = "red"
+            document.getElementById("tal1").style.backgroundColor = "red"
+            document.getElementById("cap1").style.backgroundColor = "red"
+        }
+        btn.addEventListener("click", pergunta2 ())
+                function pergunta3 () {
+            document.getElementById("botao1").style.backgroundColor = "red"
+            document.getElementById("botao2").style.backgroundColor = "green"
+            document.getElementById("botao3").style.backgroundColor = "red"
+            document.getElementById("botao4").style.backgroundColor = "red"
+            document.getElementById("tal1").style.backgroundColor = "green"
+            document.getElementById("cap1").style.backgroundColor = "green"
+        }
+        btan.addEventListener("click", pergunta3 ())
+    </script>
+        <style> table, th , td {border: 3px solid black; background-color: white; text-align: center; font-size: 150%;}</style>
+          <center>
+    <h1 style="font-size: 300%; color: rgb(255, 255, 255);">Clique no "enter" para submeter a resultado</h1>
+    <table id="table1" style="font-size: 200%;">
+    <tr><th colspan="2" id="tr1">Qual é a metade de 36 ?</th></tr>
+    <tr><td id="td1">Resposta</td>
+    <td id="td2"><input type="number" id="Var1" style="font-size: 100%;"></td><button type="button" onclick="pergunta1 ()" id="botao" hidden></button></tr>
+   </table>
+<br><br>
+   <hr style="color: white;">
+   <br>
+   <h2 style="font-size: 300%; color: white;">Selecione a opção correta</h2>
+   <table style="font-size: 200%;" id="tal1">
+    <tr><th colspan="2" id="cap1">Qual é a capital da Austria ?</th></tr>
+    <tr><td><button style="width: 100%; height: 100%;font-size: 100%;" id="botao1" onclick="pergunta2 ()">Graz</button></td>
+    <td><button style="font-size: 100%; width: 100%; height: 100%;" id="botao2" onclick="pergunta3 ()">Viena</button></td></tr>
+<tr><td><button style="font-size: 100%; width: 100%; height: 100%;" id="botao3" onclick="pergunta2 ()">Salzburg</button></td>
+<td><button style="font-size: 100%; width: 100%; height: 100%;" id="botao4" onclick="pergunta2 ()">Innsbruck</button></td></tr></table>
+</center>
+<br>
+<a href="Index.html"><p style="text-align: right; color: blueviolet;">Pagina inicial</p></a>
+    </body>
+</html>

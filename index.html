@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Comparações</title></head>
+   <body style="background-image: url(imagem/Fundo.jpg); background-repeat: no-repeat; background-size: 100%; background-attachment: fixed;">
+    <script type="text/javascript">
+        document.addEventListener("keypress" , function(event) { if (event.key === "Enter"){const btn = document.querySelector("#botao"); btn.click ()}})
+        function vinho () {
+        var x , y
+        let text
+        x = parseInt(document.getElementById("Variavel1").value)
+        y = parseInt(document.getElementById("Variavel2").value)
+        if (x < y) {text = document.getElementById("tudo").innerHTML = x + " < " + y}
+        else if (x > y) {text = document.getElementById("tudo").innerHTML = x + " > " + y}
+        else {text = document.getElementById("tudo").innerHTML = x + " = " + y}
+    } 
+    document.addEventListener("keypress" , function(event) { if (event.key === "Enter"){const ban = document.querySelector("#bot"); ban.click ()}})
+    function triangulo () {
+        var x , y ,z
+        let text
+        x = parseInt(document.getElementById("var1").value)
+        y = parseInt(document.getElementById("var2").value)
+        z = parseInt(document.getElementById("var3").value)
+        if (x < y && y < z) {text = document.getElementById("resultado").innerHTML = "Nº1" + " < " + "Nº2" + " < " + "Nº3"}
+        else if (x > y && y > z) {text = document.getElementById("resultado").innerHTML = "Nº1" + " > " + "Nº2" + " > " + "Nº3"}
+        else if (y < x && x < z) {text = document.getElementById("resultado").innerHTML = "Nº2" + " < " + "Nº1" + " < " + "Nº3"}
+        else if (y > x && x > z) {text = document.getElementById("resultado").innerHTML = "Nº2" + " > " + "Nº1" + " > " + "Nº3"}
+        else if (x < z && z < y) {text = document.getElementById("resultado").innerHTML = "Nº1" + " < " + "Nº3" + " < " + "Nº2"}
+        else if (x > z && z > y) {text = document.getElementById("resultado").innerHTML = "Nº1" + " > " + "Nº3" + " > " + "Nº2"}
+        else if (x = y && x < z) {text = document.getElementById("resultado").innerHTML = "Nº1" + " = " + "Nº2" + " < " + "Nº3"}
+        else if (x = y && x > z) {text = document.getElementById("resultado").innerHTML = "Nº1" + " = " + "Nº2" + " > " + "Nº3"}
+        else if (y = z && y < x) {text = document.getElementById("resultado").innerHTML = "Nº1" + " < " + "Nº2" + " = " + "Nº3"}
+        else if (y = z && y > x) {text = document.getElementById("resultado").innerHTML = "Nº1" + " > " + "Nº2" + " = " + "Nº3"}
+        else if (x = z && x < y) {text = document.getElementById("resultado").innerHTML = "Nº1" + " = " + "Nº3" + " < " + "Nº2"}
+        else if (x = z && x > y) {text = document.getElementById("resultado").innerHTML = "Nº1" + " = " + "Nº3" + " > " + "Nº2"}
+        else {text = document.getElementById("resultado").innerHTML = "Nº1" + " = " + "Nº2" + " = " + "Nº3"}
+    }
+    </script>
+    <center>
+        <br>
+        <h1 style="font-size: 300%; color: white;">Clique no "Enter" para apresentar o resultado</h1>
+        <br>
+        <table style="border: 2px solid black; text-align: center; font-size: 200%;">
+        <tr><th colspan="2" style="border: 2px solid black; background-color: white;">Insira os Números nos quadrados amarelos</th></tr>
+        <tr><td  style="border: 2px solid black; background-color: white;">Número 1</td><td style="border: 2px solid black; background-color: white;">Número 2</td></tr>
+       <tr><td style="border: 2px solid black;"><input type="number" id="Variavel1" style="font-size: 90%; background-color: yellow;"></td>
+        <td style="border: 2px solid black;"><input type="number" id="Variavel2" style="font-size: 90%; background-color: yellow;"></td>
+        <button type="button" onclick="vinho ()" id="botao" hidden></button></tr>
+        <tr><td colspan="2" style="border: 2px solid black; background-color: white;"><p id="tudo" style="font-size: 100%;"></p></td></tr></center>
+    </table>
+    <br>
+    <hr style="color: white;">
+    <br>
+    <br>
+ <style> table , th ,td {border: 2px solid black;background-color: white;}</style>
+ <table style="text-align: center; font-size: 25px;">
+    <tr><th colspan="3">Insira os Números nos quadrados amarelos</th></tr>
+    <tr><td>Número 1</td>
+    <td>Número 2</td>
+<td>Número 3</td></tr>
+<tr><td><input id="var1" type="number" style="background-color: yellow; font-size:100%;"></td>
+<td><input type="number" id="var2" style="background-color: yellow; font-size: 100%;"></td>
+<td><input type="number" id="var3" style="background-color: yellow; font-size: 100%;"></td><button type="button" id="bot" onclick="triangulo ()" hidden></button></tr>
+<tr><td colspan="3"><p id="resultado" style="font-size: 100%;"></p></td></tr>
+ </table>
+   <br><br><br>
+ <a href="Bonus.html"><p style="text-align: right;color: rgb(34, 90, 194);">Bónus</p></a>
+   </body> 
+</html>
